@@ -1,3 +1,4 @@
+![Alt text](https://github.com/adilshehzad786/Markdown-Cheatsheet-and-attractive-Readme.md-files/blob/master/Instant%20Markdown.png "Instant Markdown")
 Welcome to the Markdown-Cheatsheet-and-attractive-Readme.md-files wiki!
 
 >Markdown is a lightweight markup language that simplifies the workflow of web writers. It was
