@@ -35,3 +35,20 @@
 <br>
 `- And the list goes on.`
 <br>
+
+# Nested lists
+
+- First level
+   - Second level
+     - Third level
+   - Second level again
+
+## Markdown code
+
+- First level
+   - Second level
+     - Third level
+   - Second level again
+***
+
+> Change to semi-colon sign to -
