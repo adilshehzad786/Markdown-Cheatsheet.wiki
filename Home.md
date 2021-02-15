@@ -1,4 +1,4 @@
-![alt text](https://github.com/adilshehzad786/Markdown-Cheatsheet-and-attractive-Readme.md-files/blob/master/animation.gif "Instant Markdown")
+![alt text](https://github.com/adilshehzad786/Markdown-Cheatsheet/blob/master/markdown%20(1).png?raw=true "Instant Markdown")
 
 Welcome to the Markdown-Cheatsheet-and-attractive-Readme.md-files wiki!
 
